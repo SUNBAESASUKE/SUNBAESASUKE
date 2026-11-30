@@ -1,4 +1,5 @@
-"naruto"
+<p align="center">
+"Naruto."
 
 
 <p align="center">
